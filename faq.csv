@@ -1,0 +1,716 @@
+Question,Answer
+What is AI?,Artificial Intelligence is the simulation of human intelligence by machines.
+Define AI.,Artificial Intelligence is the simulation of human intelligence by machines.
+What does AI stand for?,AI stands for Artificial Intelligence.
+Explain Artificial Intelligence.,Artificial Intelligence enables machines to perform tasks requiring human intelligence.
+What is Machine Learning?,Machine Learning enables systems to learn from data.
+Define Machine Learning.,Machine Learning is a subset of AI that learns from experience.
+What is Deep Learning?,Deep Learning is a subset of Machine Learning based on neural networks.
+Define Deep Learning.,Deep Learning uses multiple neural network layers for learning.
+What is NLP?,Natural Language Processing allows computers to understand human language.
+Define NLP.,Natural Language Processing deals with text and speech processing.
+What is Computer Vision?,Computer Vision enables computers to interpret images and videos.
+What is Data Science?,Data Science extracts useful information from data.
+What is Big Data?,Big Data refers to extremely large datasets.
+What is Data Mining?,Data Mining discovers patterns in large datasets.
+What is Python?,Python is a high-level programming language.
+Define Python.,Python is an interpreted programming language.
+What is Java?,Java is an object-oriented programming language.
+What is C++?,C++ is a programming language used for system and application development.
+What is C?,C is a procedural programming language.
+What is JavaScript?,JavaScript is used to make websites interactive.
+What is HTML?,HTML is the standard language for creating web pages.
+What is CSS?,CSS styles the appearance of web pages.
+What is SQL?,SQL is used to manage relational databases.
+What is PHP?,PHP is a server-side scripting language.
+What is React?,React is a JavaScript library for building user interfaces.
+What is Angular?,Angular is a web application framework.
+What is Node.js?,Node.js allows JavaScript to run on servers.
+What is Git?,Git is a version control system.
+What is GitHub?,GitHub is a platform for hosting Git repositories.
+What is VS Code?,Visual Studio Code is a popular code editor.
+What is an IDE?,An IDE provides tools for software development.
+What is an Algorithm?,An algorithm is a step-by-step procedure for solving a problem.
+What is a Flowchart?,A flowchart graphically represents an algorithm.
+What is a Variable?,A variable stores data values.
+What is a Loop?,A loop repeats a block of code.
+What is an Array?,An array stores multiple values in one variable.
+What is a Function?,A function is a reusable block of code.
+What is OOP?,Object-Oriented Programming organizes code using objects and classes.
+What is a Class?,A class is a blueprint for creating objects.
+What is an Object?,An object is an instance of a class.
+What is Encapsulation?,Encapsulation protects data within a class.
+What is Inheritance?,Inheritance allows one class to acquire properties of another.
+What is Polymorphism?,Polymorphism allows methods to behave differently.
+What is Abstraction?,Abstraction hides implementation details.
+What is a Database?,A database stores organized information.
+What is MySQL?,MySQL is a relational database management system.
+What is MongoDB?,MongoDB is a NoSQL database.
+What is Firebase?,Firebase is a backend development platform by Google.
+What is Cloud Computing?,Cloud Computing delivers computing services over the Internet.
+What is AWS?,AWS is Amazon's cloud computing platform.
+What is Microsoft Azure?,Azure is Microsoft's cloud computing platform.
+What is Google Cloud?,Google Cloud provides cloud computing services.
+What is Virtualization?,Virtualization creates virtual versions of computing resources.
+What is Docker?,Docker is a platform for containerized applications.
+What is Kubernetes?,Kubernetes manages containerized applications.
+What is DevOps?,DevOps combines software development and IT operations.
+What is Networking?,Networking connects computers for communication.
+What is an IP Address?,An IP address uniquely identifies a device on a network.
+What is IPv4?,IPv4 is the fourth version of Internet Protocol.
+What is IPv6?,IPv6 is the latest version of Internet Protocol.
+What is DNS?,DNS translates domain names into IP addresses.
+What is DHCP?,DHCP automatically assigns IP addresses.
+What is a Router?,A router connects different networks.
+What is a Switch?,A switch connects devices within a local network.
+What is a Hub?,A hub broadcasts data to all connected devices.
+What is a Modem?,A modem connects a network to the Internet.
+What is a Firewall?,A firewall protects networks from unauthorized access.
+What is Cybersecurity?,Cybersecurity protects systems from cyber threats.
+What is Encryption?,Encryption converts data into a secure format.
+What is Decryption?,Decryption converts encrypted data back to its original form.
+What is Malware?,Malware is malicious software.
+What is a Virus?,A virus is malicious software that infects files.
+What is a Trojan?,A Trojan disguises itself as legitimate software.
+What is Ransomware?,Ransomware encrypts files and demands payment.
+What is Phishing?,Phishing tricks users into revealing sensitive information.
+What is Authentication?,Authentication verifies a user's identity.
+What is Authorization?,Authorization determines access permissions.
+What is RAM?,RAM temporarily stores data for running programs.
+What is ROM?,ROM permanently stores firmware.
+What is a CPU?,CPU executes computer instructions.
+What is a GPU?,GPU processes graphics and parallel computations.
+What is a Motherboard?,The motherboard connects all computer components.
+What is an Operating System?,An operating system manages hardware and software resources.
+What is Windows?,Windows is an operating system by Microsoft.
+What is Linux?,Linux is an open-source operating system.
+What is Android?,Android is Google's mobile operating system.
+What is iOS?,iOS is Apple's mobile operating system.
+What is E-commerce?,E-commerce is buying and selling products online.
+What is Online Banking?,Online banking allows banking over the Internet.
+What is a Credit Card?,A credit card allows purchases using borrowed funds.
+What is a Debit Card?,A debit card deducts money directly from a bank account.
+What is Healthcare?,Healthcare focuses on maintaining health and treating diseases.
+What is a Hospital?,A hospital provides medical care.
+What is a Doctor?,A doctor diagnoses and treats illnesses.
+What is a Pharmacy?,A pharmacy dispenses medicines.
+What is Education?,Education is the process of learning knowledge and skills.
+What is a University?,A university provides higher education.
+What is a Scholarship?,A scholarship provides financial aid for education.
+What is an Examination?,An examination evaluates knowledge and skills.
+What is Mathematics?,"Mathematics studies numbers, quantities, and patterns."
+What is Physics?,"Physics studies matter, energy, and forces."
+What is Chemistry?,Chemistry studies substances and their reactions.
+What is Biology?,Biology studies living organisms.
+What is Geography?,Geography studies Earth's physical features and populations.
+What is History?,History studies past events.
+What is General Knowledge?,General Knowledge consists of information from various subjects.
+What is TensorFlow?,TensorFlow is an open-source machine learning framework developed by Google.
+What is PyTorch?,PyTorch is an open-source deep learning framework developed by Meta.
+What is Scikit-learn?,Scikit-learn is a Python library for machine learning.
+What is Pandas?,Pandas is a Python library for data analysis and manipulation.
+What is NumPy?,NumPy is a Python library for numerical computing.
+What is Matplotlib?,Matplotlib is a Python library used for plotting graphs.
+What is Seaborn?,Seaborn is a Python library for statistical data visualization.
+What is OpenCV?,OpenCV is a computer vision library.
+What is Jupyter Notebook?,Jupyter Notebook is an interactive environment for writing Python code.
+What is Anaconda?,Anaconda is a Python distribution for data science.
+What is Supervised Learning?,Supervised learning trains models using labeled data.
+What is Unsupervised Learning?,Unsupervised learning finds patterns in unlabeled data.
+What is Reinforcement Learning?,Reinforcement learning learns through rewards and penalties.
+What is Classification?,Classification predicts categories or labels.
+What is Regression?,Regression predicts continuous numerical values.
+What is Clustering?,Clustering groups similar data together.
+What is K-Means?,K-Means is a clustering algorithm.
+What is Decision Tree?,A Decision Tree is a machine learning algorithm for classification and regression.
+What is Random Forest?,Random Forest combines multiple decision trees for better predictions.
+What is Support Vector Machine?,Support Vector Machine is a supervised machine learning algorithm.
+What is KNN?,K-Nearest Neighbors classifies data based on nearby examples.
+What is Logistic Regression?,Logistic Regression is used for binary classification.
+What is Linear Regression?,Linear Regression predicts numerical values using linear relationships.
+What is Gradient Descent?,Gradient Descent minimizes the error of machine learning models.
+What is Overfitting?,Overfitting occurs when a model memorizes training data.
+What is Underfitting?,Underfitting occurs when a model fails to learn patterns.
+What is Accuracy?,Accuracy measures correct predictions.
+What is Precision?,Precision measures positive prediction correctness.
+What is Recall?,Recall measures the ability to find positive cases.
+What is F1 Score?,F1 Score combines precision and recall.
+What is Confusion Matrix?,A confusion matrix summarizes prediction results.
+What is Dataset?,A dataset is a collection of related data.
+What is Training Data?,Training data teaches a machine learning model.
+What is Test Data?,Test data evaluates model performance.
+What is Validation Data?,Validation data tunes model parameters.
+What is Feature?,A feature is an input variable used for prediction.
+What is Label?,A label is the target output in supervised learning.
+What is Epoch?,An epoch is one complete pass through training data.
+What is Batch Size?,Batch size is the number of samples processed together.
+What is Learning Rate?,Learning rate controls model update speed.
+What is Neural Network?,A neural network is a model inspired by the human brain.
+What is Perceptron?,A perceptron is the simplest neural network.
+What is CNN?,CNN stands for Convolutional Neural Network.
+What is RNN?,RNN stands for Recurrent Neural Network.
+What is LSTM?,LSTM is a type of recurrent neural network.
+What is Transformer?,Transformer is a neural network architecture for sequence modeling.
+What is Attention Mechanism?,Attention helps models focus on relevant information.
+What is Tokenization?,Tokenization splits text into smaller units.
+What is Stemming?,Stemming removes word endings.
+What is Lemmatization?,Lemmatization converts words to their root forms.
+What is ChatGPT?,ChatGPT is a conversational AI model developed by OpenAI.
+What is Generative AI?,Generative AI creates new content like text and images.
+What is Prompt Engineering?,Prompt engineering designs effective AI prompts.
+What is OCR?,OCR converts images of text into editable text.
+What is Speech Recognition?,Speech recognition converts speech into text.
+What is Text-to-Speech?,Text-to-Speech converts text into spoken audio.
+What is Speech-to-Text?,Speech-to-Text converts spoken words into text.
+What is Blockchain?,Blockchain is a distributed digital ledger.
+What is Cryptocurrency?,Cryptocurrency is a digital currency secured by cryptography.
+What is Bitcoin?,Bitcoin is the first decentralized cryptocurrency.
+What is Ethereum?,Ethereum is a blockchain platform supporting smart contracts.
+What is Smart Contract?,A smart contract automatically executes agreements.
+What is NFT?,NFT stands for Non-Fungible Token.
+What is IoT?,IoT connects physical devices to the internet.
+What is Edge Computing?,Edge computing processes data near its source.
+What is 5G?,5G is the fifth generation of mobile networks.
+What is Bluetooth?,Bluetooth enables short-range wireless communication.
+What is Wi-Fi?,Wi-Fi provides wireless internet connectivity.
+What is USB?,USB connects devices for data transfer and power.
+What is SSD?,SSD is a fast solid-state storage device.
+What is HDD?,HDD is a magnetic storage device.
+What is Cache Memory?,Cache memory stores frequently accessed data for quick access.
+What is BIOS?,BIOS initializes computer hardware during startup.
+What is UEFI?,UEFI is a modern replacement for BIOS.
+What is Command Prompt?,Command Prompt is a Windows command-line interface.
+What is PowerShell?,PowerShell is a task automation shell from Microsoft.
+What is Linux Terminal?,Linux Terminal allows command-line interaction.
+What is Ping?,Ping checks network connectivity.
+What is Traceroute?,Traceroute shows the path packets take.
+What is Bandwidth?,Bandwidth is the maximum data transfer capacity.
+What is Latency?,Latency is the delay in data transmission.
+What is Packet?,A packet is a unit of transmitted data.
+What is VPN?,VPN creates a secure internet connection.
+What is MAC Address?,A MAC address uniquely identifies a network interface.
+What is HTTP?,HTTP is the protocol for web communication.
+What is HTTPS?,HTTPS secures web communication using encryption.
+What is FTP?,FTP transfers files between computers.
+What is SMTP?,SMTP sends email messages.
+What is POP3?,POP3 retrieves email from a server.
+What is IMAP?,IMAP synchronizes email across devices.
+What is URL?,A URL is the address of a web resource.
+What is Domain Name?,A domain name identifies a website.
+What is Web Hosting?,Web hosting stores website files online.
+What is API?,An API allows software applications to communicate.
+What is REST API?,REST API follows REST architecture principles.
+What is JSON?,JSON is a lightweight data interchange format.
+What is XML?,XML stores and transports structured data.
+What is CSV?,CSV stores tabular data separated by commas.
+What is PDF?,PDF is a portable document format.
+What is ZIP File?,A ZIP file compresses one or more files.
+What is Backup?,A backup is a copy of important data.
+What is Restore?,Restore recovers data from a backup.
+What is football?,Football is a team sport played between two teams of eleven players.
+What is cricket?,Cricket is a bat-and-ball game played between two teams of eleven players.
+What is basketball?,Basketball is a sport where two teams try to score by shooting a ball through a hoop.
+What is volleyball?,Volleyball is a sport where two teams hit a ball over a net.
+What is tennis?,Tennis is a racket sport played individually or in doubles.
+What is badminton?,Badminton is a racket sport played with a shuttlecock.
+What is hockey?,Hockey is a sport played with sticks and a ball or puck.
+What is baseball?,Baseball is a bat-and-ball sport played between two teams.
+What is rugby?,Rugby is a contact team sport played with an oval ball.
+What is table tennis?,Table tennis is a racket sport played on a table with a lightweight ball.
+How many players are in a football team?,A football team has 11 players on the field.
+How many players are in a cricket team?,A cricket team consists of 11 players.
+How many players are in a basketball team?,A basketball team has 5 players on the court.
+How many players are in a volleyball team?,A volleyball team has 6 players on the court.
+How many overs are played in a T20 match?,Each team plays 20 overs in a T20 cricket match.
+What is an over in cricket?,An over consists of six legal deliveries bowled by one bowler.
+What is a wicket?,A wicket can refer to the set of stumps or the dismissal of a batsman.
+What is LBW?,LBW stands for Leg Before Wicket in cricket.
+What is a century in cricket?,A century is when a batsman scores 100 runs in one innings.
+What is a hat-trick in cricket?,A hat-trick is taking three wickets in three consecutive balls.
+What is FIFA?,FIFA is the international governing body of football.
+What is ICC?,ICC is the International Cricket Council.
+What is the Olympics?,The Olympics are international multi-sport games held every four years.
+What is the FIFA World Cup?,The FIFA World Cup is the world's biggest international football tournament.
+What is the Cricket World Cup?,The Cricket World Cup is an international championship organized by the ICC.
+How long is a football match?,A football match lasts 90 minutes plus added time.
+How long is a basketball game?,A basketball game consists of four quarters.
+What is extra time in football?,Extra time consists of two 15-minute periods played if needed.
+What is a penalty kick?,A penalty kick is awarded after certain fouls inside the penalty area.
+What is offside in football?,Offside is a rule that prevents unfair attacking advantage.
+What is a red card?,A red card sends a player off the field permanently.
+What is a yellow card?,A yellow card is a warning given by the referee.
+What is a free kick?,A free kick is awarded after a foul.
+What is a corner kick?,A corner kick is awarded when the defending team last touches the ball before it crosses the goal line.
+What is a goal kick?,A goal kick restarts play after the attacking team sends the ball over the goal line.
+What is a slam dunk?,A slam dunk is a basketball shot where the ball is forcefully put through the hoop.
+What is a three-pointer?,A three-pointer is a basketball shot worth three points.
+What is a foul in basketball?,A foul is illegal physical contact between players.
+What is a serve in volleyball?,A serve starts play by hitting the ball over the net.
+What is an ace in tennis?,An ace is a serve that the opponent cannot touch.
+What is Wimbledon?,Wimbledon is the oldest tennis tournament in the world.
+What is the Grand Slam in tennis?,The Grand Slam refers to the four major tennis tournaments.
+What is the Super Bowl?,The Super Bowl is the championship game of the NFL.
+What is Formula One?,Formula One is the highest class of international auto racing.
+What is MotoGP?,MotoGP is the premier motorcycle racing championship.
+What is athletics?,"Athletics includes running, jumping, throwing, and walking events."
+What is a marathon?,A marathon is a long-distance running race of 42.195 kilometers.
+What is swimming?,Swimming is a sport involving movement through water using different strokes.
+What is boxing?,Boxing is a combat sport where two competitors fight using punches.
+What is wrestling?,Wrestling is a combat sport involving grappling techniques.
+Question,Answer
+What is FIFA?,FIFA stands for Fédération Internationale de Football Association and governs international football.
+What does FIFA stand for?,FIFA stands for Fédération Internationale de Football Association.
+When was FIFA founded?,"FIFA was founded on May 21, 1904."
+Where is FIFA headquarters?,"FIFA headquarters are located in Zurich, Switzerland."
+What is the main role of FIFA?,FIFA organizes and governs international football competitions.
+How many member associations does FIFA have?,FIFA has over 200 member associations.
+Who organizes the FIFA World Cup?,FIFA organizes the FIFA World Cup.
+How often is the FIFA World Cup held?,The FIFA World Cup is held every four years.
+Which country hosted the first FIFA World Cup?,Uruguay hosted the first FIFA World Cup in 1930.
+Who won the first FIFA World Cup?,Uruguay won the first FIFA World Cup.
+Which country has won the most FIFA World Cups?,Brazil has won the most FIFA World Cups with five titles.
+How many teams play in the FIFA World Cup?,"The current tournament features 32 teams, with expansion planned for future editions."
+What is the FIFA Women's World Cup?,It is the international football championship for women's national teams organized by FIFA.
+How often is the FIFA Women's World Cup held?,The FIFA Women's World Cup is held every four years.
+What is the FIFA Club World Cup?,It is an international tournament featuring champion clubs from different continents.
+What is FIFA ranking?,FIFA ranking is a system used to rank national football teams.
+How are FIFA rankings calculated?,Rankings are calculated using results from international matches.
+What is a FIFA international match?,It is an official football match recognized by FIFA between national teams.
+What is FIFA Congress?,FIFA Congress is the supreme legislative body of FIFA.
+Who elects the FIFA President?,The FIFA Congress elects the FIFA President.
+How long is the FIFA President's term?,The FIFA President serves a four-year term.
+What is the FIFA Council?,The FIFA Council is responsible for strategic decisions within FIFA.
+How many confederations are under FIFA?,There are six continental confederations under FIFA.
+What is UEFA?,UEFA is the European football confederation affiliated with FIFA.
+What is AFC?,AFC is the Asian Football Confederation.
+What is CAF?,CAF is the Confederation of African Football.
+What is CONCACAF?,"CONCACAF governs football in North America, Central America, and the Caribbean."
+What is CONMEBOL?,CONMEBOL governs football in South America.
+What is OFC?,OFC is the Oceania Football Confederation.
+What is VAR in FIFA?,VAR stands for Video Assistant Referee and helps officials review important decisions.
+When was VAR introduced in the FIFA World Cup?,VAR was first used in the FIFA World Cup in 2018.
+What is the FIFA Fair Play Award?,It recognizes teams demonstrating sportsmanship during FIFA tournaments.
+What is the FIFA Golden Boot?,The Golden Boot is awarded to the tournament's top goal scorer.
+What is the FIFA Golden Ball?,The Golden Ball is awarded to the tournament's best player.
+What is the FIFA Golden Glove?,The Golden Glove is awarded to the tournament's best goalkeeper.
+What is the FIFA Young Player Award?,It is awarded to the best young player in the FIFA World Cup.
+What is extra time in FIFA tournaments?,Extra time consists of two 15-minute periods played if needed.
+What is a penalty shootout?,A penalty shootout determines the winner if scores remain level after extra time.
+How long is a FIFA football match?,A standard FIFA football match lasts 90 minutes plus added time.
+How many referees officiate a FIFA match?,"A FIFA match has one referee, two assistant referees, and additional officials including VAR where available."
+What is stoppage time?,Stoppage time is added to compensate for interruptions during the match.
+What is offside according to FIFA?,A player is offside if they gain an unfair advantage from their position when the ball is played.
+What is a free kick?,A free kick is awarded after certain fouls are committed.
+What is a direct free kick?,A direct free kick allows the ball to be kicked directly into the goal.
+What is an indirect free kick?,An indirect free kick requires another player to touch the ball before a goal can be scored.
+What is a yellow card in FIFA?,A yellow card is an official warning for misconduct.
+What is a red card in FIFA?,A red card results in a player's dismissal from the match.
+What happens after a red card?,The player leaves the field immediately and cannot be replaced.
+What is handball in FIFA?,Handball occurs when a player illegally handles the ball with the hand or arm.
+What is the objective of FIFA?,"FIFA aims to promote, develop, and regulate football worldwide."
+Question,Answer
+Who is Lionel Messi?,Lionel Messi is an Argentine professional footballer regarded as one of the greatest players in football history.
+Who is Cristiano Ronaldo?,Cristiano Ronaldo is a Portuguese professional footballer known for his goal-scoring ability.
+Who is Neymar?,Neymar Jr. is a Brazilian professional footballer.
+Who is Kylian Mbappe?,Kylian Mbappe is a French professional footballer.
+Who is Erling Haaland?,Erling Haaland is a Norwegian professional footballer.
+Who is Kevin De Bruyne?,Kevin De Bruyne is a Belgian professional footballer.
+Who is Mohamed Salah?,Mohamed Salah is an Egyptian professional footballer.
+Who is Robert Lewandowski?,Robert Lewandowski is a Polish professional footballer.
+Who is Luka Modric?,Luka Modric is a Croatian professional footballer.
+Who is Karim Benzema?,Karim Benzema is a French professional footballer.
+Who is Vinicius Junior?,Vinicius Junior is a Brazilian professional footballer.
+Who is Jude Bellingham?,Jude Bellingham is an English professional footballer.
+Who is Harry Kane?,Harry Kane is an English professional footballer.
+Who is Pedri?,Pedri is a Spanish professional footballer.
+Who is Lamine Yamal?,Lamine Yamal is a Spanish professional footballer.
+Which country does Lionel Messi play for?,Lionel Messi plays for Argentina.
+Which country does Cristiano Ronaldo play for?,Cristiano Ronaldo plays for Portugal.
+Which country does Neymar play for?,Neymar plays for Brazil.
+Which country does Mbappe play for?,Kylian Mbappe plays for France.
+Which country does Haaland play for?,Erling Haaland plays for Norway.
+Which country has won the most FIFA World Cups?,Brazil has won the most FIFA World Cups.
+How many FIFA World Cups has Brazil won?,Brazil has won five FIFA World Cups.
+Which country won the FIFA World Cup in 2022?,Argentina won the FIFA World Cup in 2022.
+Who won the FIFA World Cup in 2018?,France won the FIFA World Cup in 2018.
+Which team won the first FIFA World Cup?,Uruguay won the first FIFA World Cup in 1930.
+What is Real Madrid?,Real Madrid is a Spanish professional football club.
+What is FC Barcelona?,FC Barcelona is a Spanish professional football club.
+What is Manchester United?,Manchester United is an English professional football club.
+What is Manchester City?,Manchester City is an English professional football club.
+What is Liverpool FC?,Liverpool is an English professional football club.
+What is Arsenal FC?,Arsenal is an English professional football club.
+What is Chelsea FC?,Chelsea is an English professional football club.
+What is Bayern Munich?,Bayern Munich is a German professional football club.
+What is Paris Saint-Germain?,Paris Saint-Germain is a French professional football club.
+What is Juventus?,Juventus is an Italian professional football club.
+What is AC Milan?,AC Milan is an Italian professional football club.
+What is Inter Milan?,Inter Milan is an Italian professional football club.
+What is Borussia Dortmund?,Borussia Dortmund is a German professional football club.
+What is Ajax?,Ajax is a Dutch professional football club.
+What is Benfica?,Benfica is a Portuguese professional football club.
+Who is the captain of Argentina?,Lionel Messi is the captain of the Argentina men's national football team.
+Who is the captain of Portugal?,Cristiano Ronaldo is the captain of the Portugal men's national football team.
+Who won the Ballon d'Or in 2023?,Lionel Messi won the Ballon d'Or in 2023.
+What is the Ballon d'Or?,The Ballon d'Or is an annual award presented to the world's best football player.
+Who has won the most Ballon d'Or awards?,Lionel Messi has won the most Ballon d'Or awards.
+What is the UEFA Champions League?,The UEFA Champions League is Europe's top club football competition.
+What is the Premier League?,The Premier League is the top professional football league in England.
+What is La Liga?,La Liga is the top professional football league in Spain.
+What is Serie A?,Serie A is the top professional football league in Italy.
+What is the Bundesliga?,The Bundesliga is the top professional football league in Germany.
+Question,Answer
+What is programming?,Programming is the process of writing instructions that a computer can execute.
+Who is a programmer?,"A programmer writes, tests, and maintains computer programs."
+What is coding?,Coding is the process of writing source code using a programming language.
+What is source code?,Source code is the human-readable code written by programmers.
+What is a compiler?,A compiler translates source code into machine code before execution.
+What is an interpreter?,An interpreter executes source code line by line without creating a separate executable.
+What is machine code?,Machine code is the binary language directly understood by a computer's processor.
+What is debugging?,Debugging is the process of finding and fixing errors in a program.
+What is a syntax error?,A syntax error occurs when code violates the rules of a programming language.
+What is a logical error?,A logical error causes a program to produce incorrect results even though it runs successfully.
+What is a runtime error?,A runtime error occurs while a program is executing.
+What is pseudocode?,Pseudocode is an informal description of a program's logic.
+What is an operator?,An operator performs operations on variables and values.
+What are arithmetic operators?,Arithmetic operators perform mathematical calculations such as addition and subtraction.
+What are comparison operators?,Comparison operators compare two values and return true or false.
+What are logical operators?,Logical operators combine or invert Boolean expressions.
+What is a conditional statement?,A conditional statement executes code based on a condition.
+What is an if statement?,An if statement executes code only if a condition is true.
+What is an if-else statement?,An if-else statement executes one block if a condition is true and another if it is false.
+What is a switch statement?,A switch statement selects one block of code from multiple options.
+What is a while loop?,A while loop repeats code while a condition remains true.
+What is a for loop?,A for loop repeats code for a specified number of iterations.
+What is a do-while loop?,A do-while loop executes code at least once before checking the condition.
+What is recursion?,Recursion is a technique where a function calls itself.
+What is a parameter?,A parameter is a variable defined in a function declaration.
+What is an argument?,An argument is a value passed to a function when it is called.
+What is a return statement?,A return statement ends a function and sends a value back to the caller.
+What is a local variable?,A local variable is accessible only within the function where it is declared.
+What is a global variable?,A global variable can be accessed from multiple parts of a program.
+What is a constant?,A constant is a value that cannot be changed during program execution.
+What is a string?,A string is a sequence of characters.
+What is an integer?,An integer is a whole number data type.
+What is a float?,A float is a data type used for decimal numbers.
+What is a Boolean?,A Boolean data type has only two values: true and false.
+What is type casting?,Type casting converts one data type into another.
+What is exception handling?,Exception handling manages errors without stopping the program.
+What is try and catch?,Try and catch blocks are used to detect and handle exceptions.
+What is an IDE used for?,"An IDE provides tools for writing, testing, and debugging code."
+What is software development?,"Software development is the process of designing, building, testing, and maintaining software."
+What is SDLC?,SDLC stands for Software Development Life Cycle.
+What are the phases of SDLC?,"The phases include planning, analysis, design, development, testing, deployment, and maintenance."
+What is version control?,Version control tracks changes to source code over time.
+What is a repository?,A repository stores project files and version history.
+What is branching in Git?,Branching allows developers to work on features independently.
+What is merging in Git?,Merging combines changes from different branches.
+What is a pull request?,A pull request proposes code changes for review before merging.
+What is frontend development?,Frontend development focuses on the user interface of a website or application.
+What is backend development?,"Backend development handles server-side logic, databases, and APIs."
+What is full-stack development?,Full-stack development includes both frontend and backend development.
+What is software testing?,Software testing verifies that a program works correctly and meets requirements.
+Question,Answer
+What is Artificial Intelligence?,Artificial Intelligence is the branch of computer science that enables machines to perform tasks requiring human intelligence.
+What is Data Science?,"Data Science is the field of extracting knowledge and insights from data using statistics, programming, and machine learning."
+What is Machine Learning?,Machine Learning is a branch of AI that enables computers to learn from data without explicit programming.
+What is Deep Learning?,Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers.
+What is Generative AI?,"Generative AI creates new content such as text, images, audio, or code using trained models."
+What is Predictive Analytics?,Predictive Analytics uses historical data to predict future outcomes.
+What is Data Analytics?,Data Analytics is the process of examining data to discover useful information.
+What is Business Intelligence?,Business Intelligence involves analyzing business data to support decision-making.
+What is a Data Scientist?,A Data Scientist analyzes data and builds models to solve real-world problems.
+Who is a Data Analyst?,A Data Analyst interprets data to help organizations make informed decisions.
+Who is a Machine Learning Engineer?,A Machine Learning Engineer develops and deploys machine learning models.
+Who is an AI Engineer?,An AI Engineer designs and builds artificial intelligence systems.
+What is Data Engineering?,Data Engineering focuses on building systems for collecting and processing large amounts of data.
+What is Feature Engineering?,Feature Engineering is the process of creating useful input features for machine learning models.
+What is Feature Selection?,Feature Selection is choosing the most relevant features for model training.
+What is a Feature Vector?,A Feature Vector is a numerical representation of data used by machine learning algorithms.
+What is Structured Data?,Structured Data is organized data stored in rows and columns.
+What is Unstructured Data?,"Unstructured Data includes text, images, videos, and audio without a predefined format."
+What is Semi-Structured Data?,Semi-Structured Data contains some organizational properties but does not fit into tables.
+What is Data Cleaning?,Data Cleaning removes errors and inconsistencies from datasets.
+What is Data Preprocessing?,Data Preprocessing prepares raw data for analysis and model training.
+What is Data Wrangling?,Data Wrangling transforms raw data into a usable format.
+What is Missing Data?,Missing Data refers to unavailable values in a dataset.
+How is missing data handled?,Missing data can be removed or filled using statistical or machine learning techniques.
+What is Outlier Detection?,Outlier Detection identifies unusual observations in a dataset.
+What is Data Visualization?,Data Visualization presents data using charts and graphs.
+Why is data visualization important?,"It helps people understand patterns, trends, and relationships in data."
+What is Exploratory Data Analysis?,Exploratory Data Analysis examines datasets to summarize their characteristics.
+What is Training Data?,Training Data is used to teach a machine learning model.
+What is Testing Data?,Testing Data evaluates the performance of a trained model.
+What is Validation Data?,Validation Data is used to tune machine learning models.
+What is Cross Validation?,Cross Validation evaluates a model using different subsets of the data.
+What is Model Training?,Model Training is the process of teaching an algorithm using data.
+What is Model Evaluation?,Model Evaluation measures how well a machine learning model performs.
+What is Model Deployment?,Model Deployment makes a trained model available for real-world use.
+What is Artificial Neural Network?,An Artificial Neural Network is a computing model inspired by biological neurons.
+What is a Hidden Layer?,A Hidden Layer is an intermediate layer in a neural network.
+What is an Activation Function?,An Activation Function determines whether a neuron should be activated.
+What is ReLU?,ReLU is an activation function that returns zero for negative inputs and the input itself for positive values.
+What is Sigmoid Function?,The Sigmoid Function maps values between 0 and 1.
+What is Softmax?,Softmax converts outputs into probability values for multiple classes.
+What is Loss Function?,A Loss Function measures the error between predicted and actual values.
+What is Cost Function?,A Cost Function calculates the average loss over the training dataset.
+What is Backpropagation?,Backpropagation updates neural network weights based on prediction errors.
+What is Gradient Descent?,Gradient Descent optimizes model parameters by minimizing the loss function.
+What is Epoch?,An Epoch is one complete pass through the entire training dataset.
+What is Batch?,A Batch is a subset of training data processed before updating the model.
+What is Batch Size?,Batch Size is the number of samples processed in one iteration.
+What is Learning Rate?,Learning Rate controls how much model weights are updated during training.
+What is AI Ethics?,AI Ethics focuses on developing artificial intelligence responsibly and fairly.
+Question,Answer
+What is Computer Vision?,Computer Vision is a field of Artificial Intelligence that enables computers to understand and interpret images and videos.
+What is an image in Computer Vision?,An image is a digital representation of a visual scene made up of pixels.
+What is a pixel?,A pixel is the smallest unit of a digital image.
+What is image processing?,Image processing involves performing operations on images to improve or analyze them.
+What is image classification?,Image classification assigns a label or category to an image.
+What is object detection?,Object detection identifies and locates objects within an image.
+What is image segmentation?,Image segmentation divides an image into meaningful regions.
+What is semantic segmentation?,Semantic segmentation assigns every pixel in an image to a specific class.
+What is instance segmentation?,Instance segmentation identifies and separates individual objects of the same class.
+What is object recognition?,Object recognition identifies known objects in images.
+What is face detection?,Face detection locates human faces in images or videos.
+What is face recognition?,Face recognition identifies or verifies a person's identity using facial features.
+What is facial landmark detection?,"Facial landmark detection identifies key points such as eyes, nose, and mouth."
+What is OCR?,OCR stands for Optical Character Recognition and converts images of text into editable text.
+What is handwriting recognition?,Handwriting recognition converts handwritten text into digital text.
+What is edge detection?,Edge detection identifies object boundaries in an image.
+What is feature extraction?,Feature extraction identifies important characteristics from image data.
+What is image filtering?,Image filtering improves image quality or extracts useful information.
+What is Gaussian Blur?,Gaussian Blur smooths an image by reducing noise and detail.
+What is image sharpening?,Image sharpening enhances edges and details in an image.
+What is image thresholding?,Thresholding converts an image into binary form based on pixel values.
+What is grayscale image?,A grayscale image contains only shades of gray instead of colors.
+What is RGB image?,"An RGB image uses red, green, and blue color channels."
+What is HSV color model?,"HSV represents colors using Hue, Saturation, and Value."
+What is histogram in image processing?,A histogram shows the distribution of pixel intensity values.
+What is histogram equalization?,Histogram equalization improves image contrast.
+What is image augmentation?,Image augmentation creates modified versions of images for model training.
+What is image annotation?,Image annotation labels objects or regions in images for training AI models.
+What is bounding box?,A bounding box is a rectangle drawn around an object in an image.
+What is IoU?,IoU stands for Intersection over Union and measures object detection accuracy.
+What is OpenCV?,OpenCV is an open-source library for Computer Vision applications.
+What is YOLO?,YOLO stands for You Only Look Once and is a real-time object detection algorithm.
+What is CNN in Computer Vision?,CNN stands for Convolutional Neural Network and is widely used for image recognition.
+What is convolution?,Convolution is an operation that extracts features from images using filters.
+What is convolution layer?,A convolution layer applies filters to detect image features.
+What is kernel in CNN?,A kernel is a small matrix used to detect patterns in an image.
+What is filter in CNN?,A filter extracts features such as edges or textures from images.
+What is feature map?,A feature map is the output produced after applying a filter.
+What is pooling?,Pooling reduces the size of feature maps while retaining important information.
+What is max pooling?,Max pooling selects the largest value from a region of the feature map.
+What is average pooling?,Average pooling calculates the average value within a region.
+What is stride in CNN?,Stride determines how far the filter moves across the image.
+What is padding?,Padding adds extra pixels around an image before convolution.
+What is transfer learning?,Transfer learning uses a pre-trained model for a new Computer Vision task.
+What is ResNet?,ResNet is a deep convolutional neural network with residual connections.
+What is VGG16?,VGG16 is a popular deep learning model for image classification.
+What is MobileNet?,MobileNet is a lightweight CNN designed for mobile devices.
+What is EfficientNet?,EfficientNet is a family of efficient deep learning models for image classification.
+What is image captioning?,Image captioning generates descriptive text for an image.
+What is pose estimation?,Pose estimation identifies the positions of human body joints in images or videos.
+Question,Answer
+What is makeup?,Makeup consists of cosmetic products used to enhance or alter a person's appearance.
+What is foundation?,Foundation is a base makeup product that evens out skin tone.
+What is concealer?,"Concealer hides dark circles, blemishes, and imperfections."
+What is primer?,Primer prepares the skin for makeup and helps it last longer.
+What is compact powder?,Compact powder sets makeup and reduces shine.
+What is loose powder?,Loose powder sets foundation and provides a smooth finish.
+What is BB cream?,BB cream is a lightweight product that combines skincare and light coverage.
+What is CC cream?,CC cream helps correct skin discoloration while providing coverage.
+What is tinted moisturizer?,A tinted moisturizer hydrates the skin while providing light coverage.
+What is blush?,Blush adds color to the cheeks for a healthy appearance.
+What is bronzer?,Bronzer adds warmth and a sun-kissed look to the skin.
+What is highlighter?,Highlighter enhances facial features by adding a luminous glow.
+What is contour?,Contour defines facial features by creating shadows.
+What is setting spray?,Setting spray helps makeup stay in place for longer.
+What is setting powder?,Setting powder locks makeup in place and controls oil.
+What is eyeliner?,Eyeliner defines the shape of the eyes.
+What is mascara?,"Mascara darkens, lengthens, and volumizes eyelashes."
+What is eyeshadow?,Eyeshadow adds color and depth to the eyelids.
+What is eyebrow pencil?,An eyebrow pencil fills and shapes the eyebrows.
+What is brow gel?,Brow gel keeps eyebrow hairs in place.
+What is lipstick?,Lipstick adds color and texture to the lips.
+What is lip gloss?,Lip gloss gives lips a shiny finish.
+What is lip liner?,Lip liner outlines the lips and prevents lipstick from bleeding.
+What is lip balm?,Lip balm moisturizes and protects the lips.
+What is matte lipstick?,Matte lipstick provides a non-shiny finish.
+What is satin lipstick?,"Satin lipstick provides a soft, slightly shiny finish."
+What is liquid lipstick?,Liquid lipstick dries into a long-lasting finish.
+What is makeup sponge?,A makeup sponge is used to blend foundation and concealer.
+What is a beauty blender?,A beauty blender is a soft sponge used for seamless makeup application.
+What is a foundation brush?,A foundation brush applies liquid or cream foundation evenly.
+What is a powder brush?,A powder brush is used to apply loose or compact powder.
+What is a blush brush?,A blush brush applies blush to the cheeks.
+What is a contour brush?,A contour brush helps define facial features.
+What is a fan brush?,A fan brush is commonly used to apply highlighter.
+What is an eyeshadow brush?,An eyeshadow brush applies and blends eyeshadow.
+What is a blending brush?,A blending brush softens eyeshadow edges.
+What is waterproof mascara?,Waterproof mascara resists water and lasts longer.
+What is waterproof eyeliner?,Waterproof eyeliner resists smudging and water.
+What is makeup remover?,Makeup remover dissolves and removes cosmetic products.
+What is micellar water?,Micellar water gently removes makeup and cleanses the skin.
+What is skin prep before makeup?,"Skin preparation includes cleansing, moisturizing, and applying primer."
+How do you choose the right foundation?,Choose a foundation that matches your skin tone and undertone.
+What is an undertone?,An undertone is the natural color beneath the skin surface.
+What are warm undertones?,"Warm undertones have yellow, golden, or peach hues."
+What are cool undertones?,"Cool undertones have pink, red, or blue hues."
+What are neutral undertones?,Neutral undertones are a balance of warm and cool tones.
+How long does makeup last?,Most makeup lasts between 6 and 12 hours depending on the products used.
+What is a full-face makeup look?,"A full-face makeup look includes foundation, eye makeup, lip products, and finishing products."
+What is natural makeup?,Natural makeup enhances features using minimal products.
+What is glam makeup?,"Glam makeup features bold eyes, defined contour, and dramatic lips."
+Question,Answer
+What is J.?,J. is a Pakistani fashion and fragrance brand founded by Junaid Jamshed.
+What does J. stand for?,J. stands for Junaid Jamshed.
+Does J. sell perfumes?,"Yes, J. offers a wide range of perfumes for men and women."
+Are J. perfumes long lasting?,Many J. perfumes are known for their good longevity depending on the fragrance.
+Does J. make perfumes for men?,"Yes, J. offers a large collection of men's perfumes."
+Does J. make perfumes for women?,"Yes, J. offers perfumes specially designed for women."
+What is Janan perfume?,Janan is one of the most popular men's perfumes by J.
+Who makes Janan perfume?,J. manufactures Janan perfume.
+Is Janan a men's perfume?,"Yes, Janan is designed for men."
+Is Janan Gold available?,"Yes, J. offers Janan Gold as a premium fragrance."
+What is Janan Gold?,Janan Gold is a luxurious fragrance from the Janan collection.
+What is Janan Platinum?,Janan Platinum is a premium men's fragrance by J.
+What is Janan Sports?,Janan Sports is a fresh and energetic fragrance by J.
+What is Janan Oud?,Janan Oud is an oud-based fragrance from the Janan series.
+What is Wasim Akram 502?,Wasim Akram 502 is a perfume collection by J. created in collaboration with Wasim Akram.
+Is Wasim Akram 502 for men?,"Yes, it is designed primarily for men."
+What is Bloom perfume?,Bloom is a floral fragrance offered by J.
+What is Belle perfume?,Belle is a women's fragrance by J.
+What is Pour Femme?,Pour Femme is a perfume collection for women by J.
+What is Pour Homme?,Pour Homme is a perfume collection for men by J.
+What type of fragrance is Janan?,"Janan has a woody, spicy, and aromatic fragrance profile."
+What type of fragrance is Janan Gold?,"Janan Gold features warm, woody, and oriental notes."
+What type of fragrance is Janan Sports?,Janan Sports has fresh and citrus-inspired notes.
+Does J. sell oud perfumes?,"Yes, J. offers several oud-based fragrances."
+What is oud?,Oud is a rich and luxurious fragrance ingredient derived from agarwood.
+Are J. perfumes suitable for daily use?,"Yes, many J. perfumes are suitable for everyday wear."
+Which J. perfume is best for office use?,Fresh and mild fragrances such as Janan Sports are suitable for office wear.
+Which J. perfume is best for weddings?,Premium fragrances like Janan Gold are popular choices for special occasions.
+Which J. perfume is best for summer?,Fresh citrus and aquatic fragrances are ideal for summer.
+Which J. perfume is best for winter?,Warm woody and oud fragrances are popular during winter.
+Do J. perfumes come in different sizes?,"Yes, J. perfumes are available in multiple bottle sizes."
+Does J. sell perfume gift sets?,"Yes, J. offers fragrance gift sets during special occasions."
+Are J. perfumes available online?,"Yes, J. perfumes can be purchased through the official J. website."
+Can I buy J. perfumes in stores?,"Yes, J. perfumes are available at J. outlets."
+How should perfume be applied?,Apply perfume to pulse points such as the wrists and neck.
+How long does perfume last?,The longevity depends on the fragrance concentration and skin type.
+What is Eau de Parfum?,Eau de Parfum contains a higher concentration of fragrance oils than Eau de Toilette.
+What is Eau de Toilette?,Eau de Toilette is a lighter fragrance with a lower concentration of perfume oils.
+How should perfume be stored?,"Store perfume in a cool, dry place away from direct sunlight."
+Can perfume expire?,"Yes, perfumes may lose quality after several years."
+Why does perfume smell different on different people?,"Body chemistry, skin type, and temperature affect fragrance."
+What are top notes in perfume?,Top notes are the first scents noticed after applying perfume.
+What are middle notes?,Middle notes form the heart of the fragrance after the top notes fade.
+What are base notes?,Base notes are the longest-lasting part of a fragrance.
+What is a woody fragrance?,"Woody fragrances contain notes such as cedarwood, sandalwood, or vetiver."
+What is a floral fragrance?,Floral fragrances are based on flower scents.
+What is an oriental fragrance?,"Oriental fragrances feature warm spices, vanilla, amber, and resins."
+What is a citrus fragrance?,"Citrus fragrances include notes such as lemon, bergamot, and orange."
+What is an aquatic fragrance?,"Aquatic fragrances provide a fresh, clean, water-inspired scent."
+Which J. perfume is most popular?,Janan is widely recognized as one of J.'s most popular perfume collections.
+Question,Answer
+What is MAC Cosmetics?,MAC Cosmetics is a global professional makeup brand known for its high-quality products.
+Who owns MAC Cosmetics?,MAC Cosmetics is owned by The Estée Lauder Companies.
+What is Maybelline?,Maybelline is an American cosmetics brand owned by L'Oréal.
+Who owns Maybelline?,Maybelline is owned by L'Oréal.
+What is L'Oréal Paris?,L'Oréal Paris is a global beauty and cosmetics brand.
+What is Huda Beauty?,Huda Beauty is a cosmetics brand founded by Huda Kattan.
+Who founded Huda Beauty?,Huda Kattan founded Huda Beauty.
+What is Fenty Beauty?,Fenty Beauty is a cosmetics brand created by Rihanna.
+Who owns Fenty Beauty?,Fenty Beauty was founded by Rihanna.
+What is Rare Beauty?,Rare Beauty is a makeup brand founded by Selena Gomez.
+Who owns Rare Beauty?,Rare Beauty was founded by Selena Gomez.
+What is e.l.f. Cosmetics?,e.l.f. Cosmetics is an affordable American beauty brand.
+What does e.l.f. stand for?,e.l.f. stands for Eyes Lips Face.
+What is NYX Professional Makeup?,NYX is a professional cosmetics brand owned by L'Oréal.
+Who owns NYX?,NYX Professional Makeup is owned by L'Oréal.
+What is Charlotte Tilbury?,Charlotte Tilbury is a luxury makeup brand founded by celebrity makeup artist Charlotte Tilbury.
+Who founded Charlotte Tilbury?,Charlotte Tilbury founded the Charlotte Tilbury beauty brand.
+What is NARS Cosmetics?,NARS is a premium cosmetics brand known for makeup and skincare.
+Who founded NARS?,NARS was founded by François Nars.
+What is Too Faced?,Too Faced is a cosmetics company known for creative makeup products.
+What is Urban Decay?,Urban Decay is a cosmetics brand famous for eye makeup and palettes.
+What is Dior Beauty?,Dior Beauty is the luxury cosmetics division of Dior.
+What is Chanel Beauty?,"Chanel Beauty offers luxury makeup, skincare, and fragrances."
+What is Lancôme?,Lancôme is a French luxury cosmetics and skincare brand.
+What is Clinique?,Clinique is known for dermatologist-developed skincare and makeup.
+What is Bobbi Brown?,Bobbi Brown is a premium cosmetics brand.
+Who founded Bobbi Brown?,Bobbi Brown founded the Bobbi Brown cosmetics brand.
+What is Revlon?,Revlon is an American cosmetics company.
+What is CoverGirl?,CoverGirl is a well-known drugstore makeup brand.
+What is Milani Cosmetics?,Milani is an affordable cosmetics brand.
+What is Essence Cosmetics?,Essence is a German cosmetics brand known for affordable makeup.
+What is Revolution Beauty?,Revolution Beauty is a British cosmetics company.
+What is ColourPop?,ColourPop is an American cosmetics brand.
+What is Benefit Cosmetics?,Benefit Cosmetics is known for brow and face makeup.
+What is Tarte Cosmetics?,Tarte is a cosmetics brand focusing on natural ingredients.
+What is Anastasia Beverly Hills?,Anastasia Beverly Hills is famous for eyebrow products.
+What is Pat McGrath Labs?,Pat McGrath Labs is a luxury makeup brand.
+Who founded Pat McGrath Labs?,Pat McGrath founded Pat McGrath Labs.
+What is Kylie Cosmetics?,Kylie Cosmetics is a beauty brand founded by Kylie Jenner.
+Who founded Kylie Cosmetics?,Kylie Jenner founded Kylie Cosmetics.
+What is Morphe?,Morphe is a cosmetics brand known for makeup brushes and palettes.
+What is Sephora?,Sephora is a global beauty retailer.
+What is Ulta Beauty?,"Ulta Beauty is a beauty retailer offering cosmetics, skincare, and haircare."
+What is primer used for?,Primer creates a smooth base and improves makeup longevity.
+Why is foundation used?,Foundation evens out the skin tone.
+Why is concealer used?,Concealer hides blemishes and dark circles.
+What is contour used for?,Contour defines and shapes facial features.
+Why is blush used?,Blush adds natural-looking color to the cheeks.
+What is bronzer used for?,Bronzer gives warmth to the complexion.
+What is highlighter used for?,Highlighter adds glow to the high points of the face.
+Why is setting spray important?,Setting spray helps makeup last longer.
+Why is setting powder used?,Setting powder reduces shine and sets makeup.
+What is waterproof makeup?,Waterproof makeup resists water and sweat.
+What is matte makeup?,Matte makeup has a shine-free finish.
+What is dewy makeup?,"Dewy makeup gives the skin a fresh, glowing appearance."
+What is full coverage foundation?,Full coverage foundation hides most skin imperfections.
+What is medium coverage foundation?,Medium coverage foundation provides balanced coverage while looking natural.
+What is light coverage foundation?,Light coverage foundation gives a natural finish with minimal coverage.
+How do I choose the right foundation shade?,Match the foundation to your jawline in natural light.
+What is oxidation in makeup?,Oxidation is when foundation becomes darker after application.
+How do I know my undertone?,"Your undertone can be warm, cool, or neutral."
+What is baking in makeup?,Baking is setting makeup with loose powder for several minutes.
+What is a cut crease?,A cut crease is an eyeshadow technique that defines the eyelid crease.
+What is a smokey eye?,A smokey eye is an eye makeup style with blended dark shades.
+How do I apply eyeliner?,Apply eyeliner close to the lash line using smooth strokes.
+How do I apply mascara?,Apply mascara from the base to the tip of the lashes.
+How do I clean makeup brushes?,Wash makeup brushes regularly with gentle soap or brush cleanser.
+How often should makeup brushes be cleaned?,Brushes should be cleaned at least once a week.
+Can makeup expire?,"Yes, makeup products have expiration dates."
+How long does foundation last?,Foundation usually lasts 6 to 24 months after opening.
+How long does mascara last?,Mascara should generally be replaced every 3 months.
+How long does lipstick last?,Lipstick typically lasts 1 to 2 years.
+Should I remove makeup before sleeping?,"Yes, removing makeup helps maintain healthy skin."
+What is micellar water?,Micellar water cleanses the skin and removes makeup.
+What is makeup remover balm?,A cleansing balm dissolves makeup and sunscreen.
+What is a beauty blender used for?,A beauty blender blends liquid and cream makeup evenly.
+Can I use fingers to apply foundation?,"Yes, fingers can be used for applying foundation."
+What is color correcting?,Color correcting uses different colors to neutralize skin discoloration.
+What color concealer hides dark circles?,Peach or orange concealer helps hide dark circles.
+What green concealer used for?,Green concealer neutralizes redness.
+What purple concealer used for?,Purple concealer brightens dull or yellow skin.
+What is cruelty-free makeup?,Cruelty-free makeup is not tested on animals.
+What is vegan makeup?,Vegan makeup contains no animal-derived ingredients.
+What is hypoallergenic makeup?,Hypoallergenic makeup is designed to reduce allergic reactions.
+Which makeup brand is beginner-friendly?,"Maybelline, e.l.f., and NYX are popular beginner-friendly brands."
+Which makeup brand is luxury?,"Dior, Chanel, Charlotte Tilbury, and Pat McGrath Labs are luxury brands."
+Which makeup brand is affordable?,"Essence, e.l.f., Maybelline, and ColourPop are affordable brands."
+What is long-lasting lipstick?,Long-lasting lipstick stays on the lips for extended periods.
+What is transfer-proof lipstick?,Transfer-proof lipstick resists smudging onto cups or clothing.
+What is liquid blush?,Liquid blush is a blendable blush with a liquid formula.
+What is cream blush?,"Cream blush provides a natural, skin-like finish."
+What is powder blush?,Powder blush is pressed powder used to color the cheeks.
+What is a makeup palette?,A makeup palette contains multiple shades in one compact.
+What is an eyeshadow palette?,An eyeshadow palette contains multiple eyeshadow colors.
+What is a lip kit?,A lip kit usually includes lipstick and matching lip liner.
+What is a makeup kit?,A makeup kit contains essential cosmetic products for application.
+What is bridal makeup?,Bridal makeup is designed for weddings and long wear.
+What is everyday makeup?,Everyday makeup uses natural-looking products suitable for daily wear.
+What is professional makeup?,Professional makeup is applied using advanced techniques and high-quality products.
